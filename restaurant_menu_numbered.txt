@@ -1,0 +1,385 @@
+BREAKFAST MENU
+1. The Full Monty - Ghc 180
+
+2. Hero's Breakfast - Ghc 190
+
+3. The Big Plate - Ghc 180
+
+4. Chicken & Waffles - Ghc 180
+
+5. Breakfast Wrap (Eggs and Chicken Sausage) - Ghc 100
+
+6. Breakfast Wrap (Vegetables and Mushrooms) - Ghc 100
+
+7. Breakfast Wrap (Egg and Bacon) - Ghc 100
+
+8. Tuna/Chicken Melt - Ghc 120
+
+9. Avocado Toast - Ghc 150
+
+10. Open Pancake Burger - Ghc 190
+
+11. Club Sandwich - Ghc 170
+
+12. BLT - Ghc 140
+
+13. Classic Chicken Sandwich - Ghc 160
+
+MAIN MENU (Available after 12 noon)
+Light Bites
+14. Chicken Wings (6) - Ghc 95
+
+15. Spring Rolls - Ghc 75
+
+16. Fish Sticks - Ghc 85
+
+17. Calamari - Ghc 110
+
+18. Chicken Tenders - Ghc 85
+
+Salads
+19. Nicoise Salad - Ghc 170
+
+20. Deluxe Chicken & Bacon Salad - Ghc 170
+
+21. Creamy Potato Salad - Ghc 140
+
+22. Mediterranean-Inspired Chicken Salad - Ghc 190
+
+Burgers
+23. Classic Beef Burger - Ghc 170
+
+24. Chicken Schnitzel Burger - Ghc 180
+
+25. Veggie Burger - Ghc 160
+
+Main Meals
+¼ Grilled Chicken (w/ side) - Ghc 160
+
+½ Grilled Chicken (w/ side) - Ghc 230
+
+26. Whole Grilled Chicken (w/ 2 sides) - Ghc 400
+
+27. Chicken Schnitzel - Ghc 170
+
+28. Pork Chops - Ghc 260
+
+29. Salmon Fillet with Seasonal Veg - Ghc 350
+
+30. Grouper Perfection with Seasonal Vegetables - Ghc 300
+
+31. Stir-fried Beef Fillet (250g) - Ghc 280
+
+Pasta
+32. Cajun Crème Penne (V) - Ghc 140
+
+33. Cajun Crème Penne with Chicken - Ghc 190
+
+34. Cajun Crème Penne with Shrimp - Ghc 250
+
+35. Spaghetti Arrabiata - Ghc 140
+
+36. Spaghetti Arrabiata with Chicken - Ghc 190
+
+37. Spaghetti Arrabiata with Shrimp - Ghc 250
+
+38. Spaghetti Bolognese - Ghc 180
+
+Sides
+39. Sauteed Potato - Ghc 60
+
+40. Mashed Potato - Ghc 60
+
+41. Fried Rice - Ghc 60
+
+42. Jollof Rice - Ghc 60
+
+43. French Fries - Ghc 60
+
+Desserts
+Ask server for available options - (Price varies)
+
+DRINKS MENU
+Hot Beverages (Coffee & Tea)
+44. Espresso (Single) - Ghc 35
+
+45. Espresso (Double) - Ghc 45
+
+46. Americano - Ghc 40
+
+47. Cappuccino - Ghc 55
+
+48. Coffee Latte - Ghc 60
+
+49. Flat White - Ghc 50
+
+50. Caffe Macchiato - Ghc 50
+
+51. Coffee Mocha - Ghc 60
+
+52. Hot Chocolate - Ghc 50
+
+53. Tea (Cup) - Ghc 35
+
+54. Tea (Pot) - Ghc 55
+
+Fresh Juices
+55. Iced Latte - Ghc 60
+
+56. Iced Mocha - Ghc 60
+
+57. Frappuccino - Ghc 70
+
+58. Cold Chocolate - Ghc 50
+
+59. Pineapple Juice - Ghc 40
+
+60. Pine-Ginger Juice - Ghc 40
+
+61. Watermelon Juice - Ghc 40
+
+Juices
+62. Passion Fruit Juice - Ghc 30
+
+63. Orange Juice - Ghc 30
+
+64. Mango Juice - Ghc 30
+
+65. Cranberry Juice - Ghc 30
+
+66. Apple Juice - Ghc 30
+
+67. Pineapple Juice - Ghc 30
+
+68. Sobolo (Hibiscus/Ginger) - Ghc 40
+
+Soft Drinks & Coolers
+69. Coke Regular - Ghc 30
+
+70. Coke Zero - Ghc 30
+
+71. Fanta - Ghc 30
+
+72. Sprite - Ghc 30
+
+73. Bb Cocktail - Ghc 30
+
+74. Malta Guinness - Ghc 30
+
+75. Red Bull - Ghc 50
+
+76. Still Water - Ghc 10
+
+77. Tonic Water - Ghc 45
+
+78. Soda Water - Ghc 45
+
+79. Sparkling Water - Ghc 30
+
+Smoothies
+80. Mango Boost - Ghc 75
+
+81. Melon Mania - Ghc 75
+
+82. Granola Mix - Ghc 75
+
+83. Tropical Flavors - Ghc 75
+
+84. Green Juice - Ghc 75
+
+Beers & Ciders
+85. Budweiser - Ghc 50
+
+86. Heineken - Ghc 50
+
+87. Stella Artois - Ghc 50
+
+88. Hunters - Ghc 40
+
+89. Savannah Dry - Ghc 40
+
+90. Club Mini - Ghc 35
+
+91. Club Shandy - Ghc 35
+
+92. Guinness - Ghc 30
+
+93. Smirnoff Ice - Ghc 35
+
+Cocktails
+94. Espresso Martini - Ghc 100
+
+95. The Bramble - Ghc 100
+
+96. Hurricane ELM - Ghc 100
+
+97. Whiskey Smash - Ghc 100
+
+98. Aperol/Campari Spritz - Ghc 120
+
+99. Mimosa Classic/Pineapple - Ghc 120
+
+100. French 75 - Ghc 120
+
+101. Amaretto/Whisky Sour - Ghc 120
+
+102. Classic Mojito - Ghc 100
+
+103. Strawberry Mojito - Ghc 110
+
+104. Mango Mojito - Ghc 110
+
+105. Sunset Beach - Ghc 100
+
+106. Tequila Sunrise - Ghc 100
+
+107. Margarita - Ghc 110
+
+108. Cosmopolitan - Ghc 110
+
+109. Strawberry Daiquiri - Ghc 120
+
+110. Classic Daiquiri - Ghc 120
+
+111. Long Island Ice Tea - Ghc 120
+
+Frozen Cocktails
+112. Frozen Strawberry Daiquiri - Ghc 120
+
+113. Frozen Mango Daiquiri - Ghc 120
+
+114. Frozen Peach Daiquiri - Ghc 120
+
+115. Frozen Passion Fruit Daiquiri - Ghc 120
+
+116. Frozen Margarita - Ghc 120
+
+117. Frozen Strawberry Margarita - Ghc 120
+
+118. Frozen Peach Margarita - Ghc 120
+
+119. Frozen Passion Fruit Margarita - Ghc 120
+
+120. Frozen Ocean - Ghc 120
+
+Mocktails & Ice Teas
+121. Raspberry & Mint Iced Tea - Ghc 70
+
+122. Peach & Passion Iced Tea - Ghc 70
+
+123. Peach & Cucumber Ice Tea - Ghc 70
+
+124. Chai Tea - Ghc 70
+
+125. House Lemonade - Ghc 75
+
+126. Frozen Mint Lemonade - Ghc 75
+
+127. Chapman - Ghc 75
+
+128. Virgin Sunset Beach - Ghc 75
+
+129. Hakuna Matata - Ghc 75
+
+130. Virgin Mojito - Ghc 75
+
+131. Virgin Colada - Ghc 75
+
+Liquors (per shot)
+132. Jack Daniels - Ghc 50
+
+133. J.W Black Label - Ghc 50
+
+134. J.W Gold Reserve - Ghc 50
+
+135. Jameson - Ghc 50
+
+136. Glenfiddich 12YRS - Ghc 75
+
+137. Glenfiddich 15YRS - Ghc 95
+
+138. Glenmorangie 10YRS - Ghc 75
+
+139. Hennessy VS - Ghc 60
+
+140. Hennessy VSOP - Ghc 95
+
+141. Courvoisier VS - Ghc 95
+
+142. Grey Goose - Ghc 60
+
+143. Absolut Vodka - Ghc 50
+
+144. Smirnoff Vodka - Ghc 50
+
+145. Ketel One Vodka - Ghc 60
+
+146. Bacardi Gold - Ghc 55
+
+147. Bacardi Silver - Ghc 55
+
+148. Bacardi Dark - Ghc 55
+
+149. Captain Morgan - Ghc 50
+
+150. Malibu - Ghc 50
+
+151. Olmeca Gold - Ghc 60
+
+152. Olmeca Silver - Ghc 50
+
+153. Don Julio - Ghc 100
+
+154. Beefeater Gin - Ghc 50
+
+155. Gordon's Gin - Ghc 50
+
+156. Tanqueray Gin - Ghc 60
+
+157. Hendricks Gin - Ghc 95
+
+158. Campari - Ghc 50
+
+159. Amaretto - Ghc 50
+
+160. Baileys - Ghc 50
+
+161. Jägermeister - Ghc 50
+
+162. Sambuca - Ghc 50
+
+163. Kahlua - Ghc 50
+
+164. Martini Rosso - Ghc 50
+
+Champagne & Sparkling Wine
+165. House Prosecco (Glass) - Ghc 90
+
+166. House Prosecco (Bottle) - Ghc 500
+
+167. Fantinel Prosecco (Bottle) - Ghc 800
+
+168. YBY (Bottle) - Ghc 800
+
+169. Veuve Du Vernay (Bottle) - Ghc 550
+
+Wines
+170. House Red (Glass) - Ghc 85
+
+171. House Red (Bottle) - Ghc 320
+
+172. House White (Glass) - Ghc 85
+
+173. House White (Bottle) - Ghc 320
+
+174. Rose (Glass) - Ghc 75
+
+175. Rose (Bottle) - Ghc 300
+
+176. Sweet Red (Glass) - Ghc 75
+
+177. Sweet Red (Bottle) - Ghc 300
+
+178. Sweet White (Glass) - Ghc 75
+
+179. Sweet White (Bottle) - Ghc 300
